@@ -57,3 +57,16 @@ next-env.d.ts
 
 # Evidencias privadas de tareas
 /storage/
+
+# Logs y archivos temporales
+*.log
+Thumbs.db
+Desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
